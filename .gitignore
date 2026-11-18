@@ -1,0 +1,24 @@
+# Python ortamı
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Veri: git'e girmez (Mac mini'de durur, haftalık harici diske yedeklenir)
+data/*
+!data/README.md
+
+# Büyük çıktı dosyaları
+*.wav
+*.flac
+*.npy
+*.npz
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Sistem
+.DS_Store
+Thumbs.db
+.obsidian/

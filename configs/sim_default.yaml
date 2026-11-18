@@ -1,0 +1,29 @@
+# Simülasyon varsayılan ayarları (Faz 2).
+# TODO işaretli değerler danışman görüşmesinden sonra gerçek donanıma göre güncellenecek.
+
+seed: 42
+
+array:
+  geometry: tetrahedral
+  radius_m: 0.05           # TODO: gerçek dizinin yarıçapı
+  center_m: [0.0, 0.0, 1.5]
+
+audio:
+  fs: 48000                # TODO: ses kartının örnekleme hızı
+  clip_seconds: 1.0
+
+source:
+  distance_m: [10, 100]
+  azimuth_deg: [0, 360]
+  elevation_deg: [0, 90]
+
+environment:
+  max_order: 0             # 0 = yansımasız açık alan
+  speed_of_sound: 343.0
+
+noise:
+  snr_db: [-10, 20]
+
+dataset:
+  n_samples: 1000
+  out_dir: data/sim/v1
