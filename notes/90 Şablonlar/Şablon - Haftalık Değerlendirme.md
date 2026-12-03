@@ -14,7 +14,7 @@ tags: [değerlendirme]
 
 | | Hedef | Gerçekleşen |
 |---|---|---|
-| Tez | 23 sa |  |
+| Tez | 15 sa |  |
 | İngilizce | 8–9 sa |  |
 | ALES | 2–3 sa |  |
 

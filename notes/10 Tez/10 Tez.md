@@ -29,6 +29,8 @@ aliases: [Tez Ana Sayfa]
 
 ## Bölümler
 
+- [Aralık 2026 Planı](Aralık%202026%20Planı.md): **Bu ayın haftalık hedefleri.**
+- [Kararlar](Kararlar.md): Verilmiş ve açık kararlar, gerekçeleriyle.
 - [Tez Çalışma Listesi](Tez%20Çalışma%20Listesi.md): **Adım adım bütün iş planı.** Ne yapacağını bilmediğinde buraya bak.
 - [Literatür](Literatür/Literatür.md): Okuma listesi ve makale notları.
 - [Deney Günlüğü](Deney%20Günlüğü/Deney%20Günlüğü.md): Her deneyin ayarları, sonuçları ve yorumu.
