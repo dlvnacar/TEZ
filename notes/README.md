@@ -5,6 +5,9 @@ tags: [ana-sayfa]
 
 # Notlar: Başla Buradan
 
+> [!WARNING] Bu klasör artık kullanılmıyor (3 Aralık 2026)
+> Tez notları Obsidian kasasında: `Documents/Obsidian Vault/TEZ` → **1 Başla Buradan**. Buradaki dosyalar sadece başvuru için duruyor (Plan 2027, sınav hata defterleri).
+
 Bu klasör Mayıs 2027'ye kadar olan dönemin **kayıt ve düşünme alanı.** Yapılacak işler burada değil, **TickTick'te**. Makaleler ve PDF'ler **Zotero'da**.
 
 ## Bu dönemin öncelikleri
